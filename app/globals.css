@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #090a0c;
+  --bg-surface: #101216;
+  --bg-surface-elevated: #16191f;
+  --bg-card: rgba(255, 255, 255, 0.03);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-gold: rgba(197, 168, 128, 0.3);
+  --text-primary: #f5f6f8;
+  --text-secondary: #9ea3ae;
+  --text-muted: #646a78;
+  --accent-gold: #c5a880;
+  --accent-gold-light: #dfc8a8;
+  --accent-gold-dark: #9a7d56;
+}
+
+@theme {
+  --color-obsidian-950: #050607;
+  --color-obsidian-900: #090a0c;
+  --color-obsidian-850: #0f1115;
+  --color-obsidian-800: #14171d;
+  --color-obsidian-750: #1a1e26;
+  --color-obsidian-700: #222731;
+  --color-gold-300: #dfc8a8;
+  --color-gold-400: #c5a880;
+  --color-gold-500: #b08f62;
+  --color-gold-600: #8c6e44;
+  --color-warm-white: #f8f9fa;
+  --color-soft-beige: #e8e2d9;
+}
+
+html {
+  scroll-behavior: auto;
+  background-color: #090a0c;
+  color: #f5f6f8;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+body {
+  background-color: #090a0c;
+  color: #f5f6f8;
+  overflow-x: hidden;
+  selection-background-color: #c5a880;
+  selection-color: #090a0c;
+}
+
+::selection {
+  background: #c5a880;
+  color: #090a0c;
+}
+
+/* Custom Architectural Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #090a0c;
+}
+::-webkit-scrollbar-thumb {
+  background: #232832;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a880;
+}
+
+/* Glassmorphic Classes */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.025);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.glass-panel-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-panel-hover:hover {
+  background: rgba(255, 255, 255, 0.045);
+  border-color: rgba(197, 168, 128, 0.3);
+  transform: translateY(-2px);
+}
+
+.glass-nav {
+  background: rgba(9, 10, 12, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f5f6f8 0%, #dfc8a8 50%, #c5a880 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.architectural-grid-bg {
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Lenis smooth scrolling class support */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* Subtle mask reveal utilities */
+.mask-radial {
+  mask-image: radial-gradient(circle at center, black 60%, transparent 100%);
+}
