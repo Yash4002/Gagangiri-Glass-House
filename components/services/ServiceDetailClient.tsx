@@ -91,7 +91,7 @@ export default function ServiceDetailClient({ service }: { service: ServiceDetai
               {/* Price & Warranty Badge */}
               <div className="mt-10 pt-6 border-t border-white/10 flex flex-wrap items-center gap-6 text-xs font-mono text-white/70">
                 <div>
-                  <span className="text-[#c5a880] block">Starting Estimate:</span>
+                  <span className="text-[#c5a880] block">Project Pricing:</span>
                   <span className="text-sm font-medium text-white">{service.estimatedStartingPrice}</span>
                 </div>
                 <div className="w-[1px] h-8 bg-white/10" />

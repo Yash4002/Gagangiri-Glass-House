@@ -52,30 +52,31 @@ export default function HeroSection() {
           <span>Architectural Glazing & Facade Atelier</span>
         </motion.div>
 
-        {/* Brand Title */}
+        {/* Brand Title (Prominent Architectural Headline) */}
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.3 }}
-          className="text-xs sm:text-sm md:text-base font-mono tracking-[0.4em] uppercase text-[#c5a880] mb-4"
+          className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-light tracking-[0.16em] sm:tracking-[0.22em] uppercase text-white mb-4 sm:mb-6"
         >
-          GAGANGIRI GLASS HOUSE
+          <span className="font-light tracking-[0.18em] text-white">GAGANGIRI </span>
+          <span className="font-normal italic text-[#dfc8a8] tracking-[0.18em]">GLASS HOUSE</span>
         </motion.h1>
 
-        {/* Main Headline with Staggered Word Reveal */}
-        <h2 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-light tracking-tight text-white leading-[1.08] mb-6 max-w-4xl">
+        {/* Main Tagline with Staggered Word Reveal */}
+        <h2 className="text-xl sm:text-3xl md:text-4xl lg:text-5xl font-extralight tracking-tight text-white/90 leading-[1.15] mb-6 max-w-3xl">
           {words.map((word, index) => (
             <motion.span
               key={index}
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 25 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{
                 duration: 0.8,
-                delay: 0.4 + index * 0.12,
+                delay: 0.4 + index * 0.1,
                 ease: [0.16, 1, 0.3, 1],
               }}
-              className={`inline-block mr-3 sm:mr-4 ${
-                word.includes("Timeless") ? "italic font-normal text-[#dfc8a8]" : ""
+              className={`inline-block mr-2 sm:mr-3 ${
+                word.includes("Timeless") ? "italic font-normal text-[#dfc8a8]" : "text-white/80"
               }`}
             >
               {word}

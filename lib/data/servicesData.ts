@@ -24,16 +24,15 @@ export const servicesData: ServiceDetail[] = [
     id: "01",
     slug: "aluminium-windows-doors",
     number: "01",
-    title: "Aluminium Windows & Doors",
-    shortDesc: "Precision-engineered slimline aluminium window and door profiles designed for maximum glass area, superior thermal insulation, and timeless aesthetics.",
+    title: "Aluminium System Windows & Doors",
+    shortDesc: "Precision-engineered slimline aluminium system window and door profiles designed for maximum glass area, superior thermal insulation, and timeless aesthetics.",
     heroTagline: "Precision. Performance. Elegance.",
-    overview: "Our high-performance aluminium window and door systems combine architectural slim sightlines with uncompromising structural rigidity. Crafted with aerospace-grade 6063-T6 virgin aluminium alloys, multi-chambered thermal breaks, and multipoint European hardware, these systems provide exceptional resistance to high wind loads, monsoon downpours, and acoustic disturbances while maximizing natural daylight.",
-    heroImage: "/images/hero-facade.jpg",
+    overview: "Our high-performance aluminium system window and door profiles combine architectural slim sightlines with uncompromising structural rigidity. Crafted with aerospace-grade 6063-T6 virgin aluminium alloys, multi-chambered thermal breaks, and multipoint European hardware, these systems provide exceptional resistance to high wind loads, monsoon downpours, and acoustic disturbances while maximizing natural daylight.",
+    heroImage: "/images/aluminium-system-windows.jpg",
     gallery: [
+      "/images/aluminium-system-windows.jpg",
       "/images/hero-facade.jpg",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
     ],
     features: [
       { title: "Ultra-Slim Sightlines", desc: "Minimal visible frame profiles as narrow as 20mm, expanding panoramic outdoor views." },
@@ -60,7 +59,7 @@ export const servicesData: ServiceDetail[] = [
     ],
     applications: ["Luxury Modern Villas", "High-Rise Penthouses", "Commercial Facades", "Corporate Offices", "Boutique Hospitality"],
     glassOptions: ["Toughened Glass (8mm-12mm)", "Low-E Sunban Double Glazed (DGU)", "Acoustic PVB Laminated", "Reflective Tinted"],
-    estimatedStartingPrice: "₹ 750 / sq.ft",
+    estimatedStartingPrice: "Custom Quote on Request",
     warranty: "10-Year Comprehensive Profile & Coating Warranty"
   },
   {
@@ -99,7 +98,7 @@ export const servicesData: ServiceDetail[] = [
       { name: "Walnut Wood Grain", hex: "#4A3319", desc: "Textured Italian walnut grain" }
     ],
     applications: ["Villa Living Rooms", "Poolside Cabanas", "Penthouse Terraces", "Luxury Restaurants & Cafes", "Showrooms"],
-    estimatedStartingPrice: "₹ 1,150 / sq.ft",
+    estimatedStartingPrice: "Custom Quote on Request",
     warranty: "10-Year Hardware & Frame Warranty"
   },
   {
@@ -110,10 +109,10 @@ export const servicesData: ServiceDetail[] = [
     shortDesc: "Multi-chambered energy-efficient uPVC systems delivering superior thermal insulation, soundproofing, and zero-maintenance durability against harsh weather.",
     heroTagline: "Quiet Comfort. High Energy Efficiency.",
     overview: "Manufactured using lead-free, UV-stabilized German formulation uPVC compound, our casement, sliding, and tilt-and-turn windows offer extraordinary acoustic damping and thermal performance. Galvanized steel reinforcement cores inside the chambers ensure structural integrity, resisting rust, rot, termites, and saline coastal air for decades.",
-    heroImage: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+    heroImage: "/images/upvc-windows-doors.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80"
+      "/images/upvc-windows-doors.jpg",
+      "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80"
     ],
     features: [
       { title: "Lead-Free Eco-Friendly Profile", desc: "100% recyclable, UV-stabilized compound designed for intense tropical sun." },
@@ -134,7 +133,7 @@ export const servicesData: ServiceDetail[] = [
       { name: "Anthracite Grey Foil", hex: "#373E48", desc: "Textured architectural slate" }
     ],
     applications: ["Residential Apartments", "Villas & Bunglows", "Hospitals & Clinics", "Educational Institutes", "Hotels"],
-    estimatedStartingPrice: "₹ 480 / sq.ft",
+    estimatedStartingPrice: "Custom Quote on Request",
     warranty: "15-Year UV & Discoloration Guarantee"
   },
   {
@@ -170,7 +169,7 @@ export const servicesData: ServiceDetail[] = [
       { name: "Frosted Glass", hex: "#D6DCE0", desc: "Satin acid-etched privacy finish" }
     ],
     applications: ["Balconies & Terraces", "Internal & External Staircases", "Swimming Pool Fencing", "Malls & Atriums", "Penthouse Decks"],
-    estimatedStartingPrice: "₹ 650 / sq.ft",
+    estimatedStartingPrice: "Custom Quote on Request",
     warranty: "10-Year Structural Integrity Guarantee"
   },
   {
@@ -204,7 +203,7 @@ export const servicesData: ServiceDetail[] = [
       { name: "Warm White Track", hex: "#F3F4F6", desc: "Pure white mounting casing" }
     ],
     applications: ["High-Rise Balconies", "Window Openings", "Stairwell Voids", "Terraces", "School & Commercial Atriums"],
-    estimatedStartingPrice: "₹ 140 / sq.ft",
+    estimatedStartingPrice: "Custom Quote on Request",
     warranty: "5-Year Rust & Tensile Warranty"
   },
   {
@@ -240,17 +239,19 @@ export const servicesData: ServiceDetail[] = [
       { name: "Ceramic Frit Printed", hex: "#C2C7CE", desc: "Dot matrix solar shading pattern" }
     ],
     applications: ["Villa Entrance Porches", "Courtyard Atriums", "Rooftop Glass Rooms", "Gazebos & Pergolas", "Commercial Skylights"],
-    estimatedStartingPrice: "₹ 950 / sq.ft",
+    estimatedStartingPrice: "Custom Quote on Request",
     warranty: "10-Year Water Leakage & Structural Warranty"
   },
   {
     id: "07",
     slug: "glass-partitions",
     number: "07",
-    title: "Glass Partitions",
-    shortDesc: "Frameless acoustic glass wall systems, fluted reeded glass dividers, and black grid industrial partitions for modern offices and luxury residences.",
-    heroTagline: "Open Architecture. Acoustic Serenity.",
-    overview: "Redefine spatial boundaries with our bespoke glass partition systems. Whether you require acoustic privacy for executive boardrooms, sophisticated fluted glass dividers for master bathrooms, or industrial loft-style grid glass partitions, our systems deliver immaculate transparency with up to 45 dB acoustic isolation.",
+    title: "Saint-Gobain Glass Partitions",
+    brandPartner: "Saint-Gobain",
+    catalogName: "Saint-Gobain SGG Stadip Silence & Masterglass Partitions",
+    shortDesc: "Official Saint-Gobain architectural glass partition systems: SGG Stadip Silence acoustic glass, SGG Diamant extra-clear, fluted reeded Masterglass, and lacquered Planilaque dividers.",
+    heroTagline: "Open Architecture. Acoustic Serenity by Saint-Gobain.",
+    overview: "Crafted exclusively with genuine Saint-Gobain architectural glass, our bespoke partition systems redefine luxury interior boundaries. Incorporating Saint-Gobain SGG Stadip Silence acoustic laminated glass, SGG Diamant low-iron extra clear glass, and artistic SGG Masterglass reeded textures, these systems achieve up to 48 dB acoustic privacy for corporate boardrooms and luxury residences.",
     heroImage: "/images/glass-partitions.jpg",
     gallery: [
       "/images/glass-partitions.jpg",
@@ -258,26 +259,27 @@ export const servicesData: ServiceDetail[] = [
       "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80"
     ],
     features: [
-      { title: "Acoustic Damping", desc: "Sound reduction indices up to 45 dB with double-glazed acoustic laminate glass." },
-      { title: "Fluted & Reeded Glass", desc: "Artistic textured glass creating diffused privacy and rich linear shadow play." },
-      { title: "Slim Black Grid Profiles", desc: "Industrial-chic slim aluminium mullions with concealed door pivots." },
-      { title: "Smart Switchable Glass Option", desc: "Instant transition from transparent to opaque privacy with a wall switch or remote." }
+      { title: "Saint-Gobain SGG Stadip Silence", desc: "Special acoustic PVB interlayer achieving up to 48 dB sound isolation for ultimate confidentiality." },
+      { title: "SGG Masterglass Fluted & Reeded", desc: "Sophisticated linear glass diffusion providing translucent visual privacy and architectural shadows." },
+      { title: "SGG Diamant Ultra-Clear Low Iron", desc: "Zero green edge tint with 99% crystal clarity for frameless executive suites." },
+      { title: "Saint-Gobain Planilaque Evolution", desc: "Lacquered colored back-painted glass panels for feature partitions and writing walls." }
     ],
     specifications: [
-      { label: "Glass Options", value: "10mm / 12mm Toughened, Fluted/Reeded, Switchable PDLC" },
-      { label: "Frame Profile", value: "25mm Slimline Aluminium / Frameless Dry-Joint" },
-      { label: "Door Hardware", value: "Hydraulic Patch Fittings, Soft-Close Sliding, Pivot Hinges" },
-      { label: "Acoustic Rating", value: "Rw 36 dB (Single Glazed) / Rw 45 dB (Double Glazed)" }
+      { label: "Glass Manufacturer", value: "Saint-Gobain India Certified" },
+      { label: "Acoustic Glass", value: "Saint-Gobain SGG Stadip Silence 10.76mm / 12.76mm" },
+      { label: "Textured & Fluted", value: "Saint-Gobain SGG Masterglass / Master-Ray / Master-Shine" },
+      { label: "Frame Profile", value: "Slimline 25mm Anodized Aluminium / Dry-Joint Frameless" },
+      { label: "Acoustic Rating", value: "Rw 38 dB to 48 dB Sound Reduction" }
     ],
     availableColors: [
-      { name: "Anodized Black", hex: "#1A1A1A", desc: "Signature matte black frame" },
-      { name: "Brushed Brass", hex: "#9E824C", desc: "Luxury satin gold brass finish" },
-      { name: "Silver Anodized", hex: "#C7CCD1", desc: "Clean metallic silver" },
-      { name: "Fluted / Ribbed Glass", hex: "#E1E6E8", desc: "Linear ribbed textured glass" }
+      { name: "SGG Diamant Ultra-Clear", hex: "#F2F7F9", desc: "Pure crystal low-iron Saint-Gobain glass" },
+      { name: "SGG Masterglass Reeded", hex: "#D6DFE2", desc: "Iconic Saint-Gobain vertical fluted texture" },
+      { name: "Anodized Matte Black Frame", hex: "#1A1A1A", desc: "Signature slim architectural matte black trim" },
+      { name: "Brushed Brass Gold", hex: "#9E824C", desc: "Luxury satin gold brass perimeter profile" }
     ],
     applications: ["Executive Boardrooms", "Office Cabins", "Master Suite Walk-in Dividers", "Shower Cubicles", "Kitchen Separation Walls"],
-    estimatedStartingPrice: "₹ 420 / sq.ft",
-    warranty: "5-Year Hardware & Glazing Warranty"
+    estimatedStartingPrice: "Custom Quote on Request",
+    warranty: "10-Year Saint-Gobain Glazing & Hardware Warranty"
   },
   {
     id: "08",
@@ -316,7 +318,7 @@ export const servicesData: ServiceDetail[] = [
       { name: "Alstone Imperial Marble", hex: "#DCD8D2", desc: "Realistic architectural stone texture" }
     ],
     applications: ["Commercial Building Facades", "Automobile Showrooms", "Petrol Pumps & Retail Outlets", "Canopy Soffit Cladding", "Corporate Headquarters"],
-    estimatedStartingPrice: "₹ 280 / sq.ft",
+    estimatedStartingPrice: "Custom Quote on Request",
     warranty: "15-Year Alstone Comprehensive Warranty"
   },
   {
@@ -365,7 +367,7 @@ export const servicesData: ServiceDetail[] = [
       { name: "Apple Wood", hex: "#A8724D", desc: "Warm amber fruitwood grain" }
     ],
     applications: ["Luxury Residences", "Commercial Offices", "Boutique Retail", "Hotel Suites", "Kitchens & Dining Areas"],
-    estimatedStartingPrice: "₹ 165 / sq.ft",
+    estimatedStartingPrice: "Custom Quote on Request",
     warranty: "25-Year Residential / 10-Year Commercial Warranty"
   },
   {
@@ -405,7 +407,7 @@ export const servicesData: ServiceDetail[] = [
       { name: "Zustina Royal Azure", hex: "#4A6E82", desc: "Deep sapphire silk textured plaster" }
     ],
     applications: ["Master Suite Accent Walls", "Home Cinema Theatres", "Living Room TV Backgrounds", "Luxury Hotel Suites", "Dining Room Ceilings"],
-    estimatedStartingPrice: "₹ 120 / sq.ft",
+    estimatedStartingPrice: "Custom Quote on Request",
     warranty: "7-Year Zustina Material Guarantee"
   },
   {
@@ -445,7 +447,7 @@ export const servicesData: ServiceDetail[] = [
       { name: "VOX White Ash", hex: "#EAE6DE", desc: "Luminous contemporary blonde wood" }
     ],
     applications: ["Concealed Master Dressing Entrances", "Hallway Feature Walls", "Outdoor Balcony & Porch Ceilings", "Home Theatres", "Luxury Commercial Foyers"],
-    estimatedStartingPrice: "₹ 240 / sq.ft",
+    estimatedStartingPrice: "Custom Quote on Request",
     warranty: "10-Year VOX System Guarantee"
   },
   {
@@ -480,7 +482,7 @@ export const servicesData: ServiceDetail[] = [
       { name: "Fluted Reeded Glass", hex: "#C4C9CC", desc: "Textured ribbed glass with champagne trim" }
     ],
     applications: ["Master Bedroom Walk-in Closets", "Penthouse Dressing Suites", "Luxury Villas", "Boutique Showrooms"],
-    estimatedStartingPrice: "₹ 1,800 / sq.ft",
+    estimatedStartingPrice: "Custom Quote on Request",
     warranty: "10-Year Hardware & Frame Warranty"
   },
   {
@@ -516,7 +518,7 @@ export const servicesData: ServiceDetail[] = [
       { name: "Antique Gold Foil", hex: "#9E824C", desc: "Vintage distressed decorative mirror" }
     ],
     applications: ["Luxury Bathrooms", "Vanity Dressing Rooms", "Entrance Foyers", "Dining Area Accent Walls", "Salons & Spas"],
-    estimatedStartingPrice: "₹ 550 / sq.ft",
+    estimatedStartingPrice: "Custom Quote on Request",
     warranty: "5-Year Silvering & Electronics Warranty"
   },
   {
@@ -551,7 +553,7 @@ export const servicesData: ServiceDetail[] = [
       { name: "Mirror Polished SS", hex: "#E2E5E8", desc: "Marine-grade 316 stainless steel finish" }
     ],
     applications: ["Architectural Villa Statements", "Commercial Headquarters", "Flagship Brand Showrooms", "Museums & Cultural Centers"],
-    estimatedStartingPrice: "Custom Project Basis",
+    estimatedStartingPrice: "Custom Quote on Request",
     warranty: "Turnkey Project Guarantee with Periodic Maintenance Support"
   }
 ];

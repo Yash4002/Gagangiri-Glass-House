@@ -12,7 +12,7 @@ const estimatorServices = [
   { name: "Frameless Glass Railings (SGP / Base Shoe)", baseRate: 650, unit: "sq.ft" },
   { name: "Marine Grade 316 Invisible Grills", baseRate: 140, unit: "sq.ft" },
   { name: "Glass Roofing & Skylights", baseRate: 950, unit: "sq.ft" },
-  { name: "Acoustic Glass Partitions", baseRate: 420, unit: "sq.ft" },
+  { name: "Saint-Gobain Acoustic Glass Partitions", baseRate: 420, unit: "sq.ft" },
   { name: "German uPVC Windows & Doors", baseRate: 480, unit: "sq.ft" },
   { name: "Waterproof SPC Wooden Flooring", baseRate: 165, unit: "sq.ft" },
   { name: "Aluminium Composite Panels / ACP", baseRate: 280, unit: "sq.ft" },
@@ -177,7 +177,7 @@ Please review and schedule a laser site measurement or detailed quotation.`;
             </div>
 
             <div className="text-xs font-mono text-[#9ea3ae] mb-6">
-              Approx. <span className="text-[#dfc8a8]">₹{estimatedRatePerSqft}</span> / sq.ft (Inclusive of fabrication & standard hardware)
+              Custom project estimate inclusive of fabrication & certified installation
             </div>
 
             {/* Spec Breakdown */}

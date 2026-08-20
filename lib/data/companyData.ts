@@ -12,7 +12,7 @@ export const companyData = {
   whatsappSecondaryRaw: "919270044428",
   email: "contact@gagangiriglasshouse.com",
   address: "4HV7+J54, Jamdar Nagar, Kasba, Baramati, Maharashtra 413102",
-  experienceYears: "10+",
+  experienceYears: "20+",
   projectsCompleted: "500+",
   happyClients: "1000+",
   customizedSolutions: "100%",
@@ -29,7 +29,7 @@ export const companyData = {
   },
 
   stats: [
-    { value: 10, suffix: "+", label: "Years of Craftsmanship", desc: "Dedicated to architectural excellence" },
+    { value: 20, suffix: "+", label: "Years of Craftsmanship", desc: "Two decades of architectural excellence" },
     { value: 500, suffix: "+", label: "Completed Projects", desc: "Luxury villas & commercial landmarks" },
     { value: 1000, suffix: "+", label: "Happy Clients", desc: "Architects, developers & homeowners" },
     { value: 100, suffix: "%", label: "Custom Engineered", desc: "Bespoke dimensions & finishes" }
@@ -37,29 +37,29 @@ export const companyData = {
 
   timeline: [
     {
-      year: "2015",
-      title: "Founding & Glass Atelier",
-      desc: "Started as a specialized architectural glass & mirror workshop focused on high-precision glass edging and custom residential glazing."
+      year: "2005",
+      title: "Founding & Precision Glass Atelier",
+      desc: "Established with a commitment to architectural glass craftsmanship, specializing in high-precision edging, beveled mirrors, and custom glazing."
+    },
+    {
+      year: "2012",
+      title: "Aluminium & Slimline Systems Expansion",
+      desc: "Pioneered advanced European aluminium sliding, bi-fold, and structural thermal-break door profiles with state-of-the-art fabrication machinery."
     },
     {
       year: "2018",
-      title: "Aluminium & Slimline Systems Expansion",
-      desc: "Introduced advanced European aluminium sliding, bi-fold, and structural thermal-break door profiles with in-house fabrication machinery."
+      title: "Façade, Railings & Invisible Safety Engineering",
+      desc: "Engineered continuous-shoe frameless glass balustrades and Marine Grade 316 invisible safety grill installations for premier high-rises and villas."
     },
     {
-      year: "2021",
-      title: "Façade & Railing Engineering",
-      desc: "Pioneered frameless continuous-shoe glass balustrades and Marine Grade 316 invisible safety grill installations for premier high-rises."
-    },
-    {
-      year: "2023",
-      title: "Interior Finishes & SPC Showroom",
-      desc: "Launched our full-spectrum 16-shade Stone Plastic Composite (SPC) flooring line, acoustic glass partitions, and designer glass wardrobes."
+      year: "2022",
+      title: "Interior Finishes, VOX 3D Panels & SPC Flooring",
+      desc: "Introduced official partnerships with VOX, Zustina Silk Liquid Wallpaper, Alstone ACP, and our 16-shade Stone Plastic Composite (SPC) flooring showroom."
     },
     {
       year: "2026",
-      title: "Turnkey Architectural Solutions",
-      desc: "Now delivering end-to-end architectural engineering, custom 3D shop drawings, fabrication, and turnkey installation across Maharashtra & Western India."
+      title: "Monumental Turnkey Architectural Solutions",
+      desc: "Delivering end-to-end architectural engineering, custom 3D shop drawings, fabrication, and turnkey installation across Baramati, Pune, Mumbai, and Western India."
     }
   ],
 

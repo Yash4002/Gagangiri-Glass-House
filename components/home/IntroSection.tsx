@@ -7,7 +7,7 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import Button from "@/components/ui/Button";
 
 const stats = [
-  { value: 10, suffix: "+", label: "Years Experience", desc: "Of engineering mastery" },
+  { value: 20, suffix: "+", label: "Years Experience", desc: "Two decades of engineering mastery" },
   { value: 500, suffix: "+", label: "Projects Completed", desc: "Luxury villas & towers" },
   { value: 1000, suffix: "+", label: "Happy Clients", desc: "Architects & homeowners" },
   { value: 100, suffix: "%", label: "Customized Solutions", desc: "Bespoke specifications" },

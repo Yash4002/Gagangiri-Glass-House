@@ -121,7 +121,7 @@ export default function AboutPage() {
 
               <div className="space-y-4 text-sm sm:text-base text-[#9ea3ae] font-light leading-relaxed mb-8">
                 <p>
-                  Established over a decade ago, Gagangiri Glass House has evolved from a specialized glass fabrication workshop into a full-scale architectural façade and interior solutions powerhouse.
+                  Established over two decades ago, Gagangiri Glass House has evolved from a specialized glass fabrication workshop into a full-scale architectural façade and interior solutions powerhouse with over 20 years of craftsmanship.
                 </p>
                 <p>
                   Today, we collaborate with premier architects, structural consultants, and luxury homeowners to deliver expansive slimline sliding doors, hurricane-resistant frameless glass railings, 316 Marine Grade invisible safety grills, and 100% waterproof SPC wooden flooring.
